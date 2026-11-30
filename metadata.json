@@ -1,0 +1,6 @@
+{
+  "name": "Kedai Mama Afnan",
+  "description": "Aplikasi Kasir POS Mobile & Toko Sembako Offline Kedai Mama Afnan dengan cetak struk Bluetooth thermal dan laporan penjualan",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
